@@ -1,0 +1,24 @@
+{
+  "short_name": "FleetTracker",
+  "name": "School Bus Fleet Operations Tracker",
+  "description": "Log kilometers run, diesel refills, and repair logs for the school bus fleet.",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "portrait"
+}
